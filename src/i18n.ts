@@ -9,6 +9,8 @@ i18n
   .use(initReactI18next)
   .init({
     fallbackLng: 'en',
+    supportedLngs: ['en', 'es'],
+    nonExplicitSupportedLngs: true,
     debug: import.meta.env.DEV,
     interpolation: {
       escapeValue: false, // React already safes from xss
