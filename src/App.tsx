@@ -2,7 +2,7 @@ import React from 'react';
 import Chatbot from './components/Chatbot';
 import { ConfigProvider } from './contexts/ConfigContext';
 import SettingsScreen from './components/SettingsScreen';
-import ReportsScreen from './components/ReportsScreen';
+import { ReportsScreen } from './features/reports';
 import AboutScreen from './components/AboutScreen';
 import { useTheme } from './hooks/useTheme';
 import DisclaimerModal from './components/DisclaimerModal';
